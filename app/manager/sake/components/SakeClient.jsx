@@ -206,6 +206,7 @@ function populateEditForm(id,
                       <span>{sake.price}</span>
                     </div>
                       {sake.abv && <div>{sake.abv}%abv</div>}
+                      {sake.staffInfo && <div><br/>{sake.staffInfo}</div>}
                       <br/>
 
                     <span className="item-button edit-button"

@@ -5,6 +5,26 @@ import { AiTwotoneCloseCircle } from "react-icons/ai";
 
 export default function SakeABVclient(props){
 
+    let xAxis = 2 // cost
+    let yAxis = 100 // abv
+
+    let minABV = 0
+    let maxABV = 0
+    let maxCost = 0
+
+    props.allSakes.forEach(sake=>{
+        if (+sake.price > maxCost) maxCost = +sake.price
+        if (+sake.abv > maxABV) maxABV = +sake.abv
+        if (minABV == 0) {
+            minABV = +sake.abv
+        }else{
+            if (+sake.abv < minABV) minABV = +sake.abv
+        }
+    })
+    // alert('minABV: ' + minABV)
+    // alert('maxABV: ' + maxABV)
+    // alert('maxCost: ' + maxCost)
+
     function openModal(section,producer,bin,size,price,description,image,staffInfo,abv){
         document.querySelector('#sake-modal').style.display = 'grid'
         document.querySelector('#sake-modal-section').innerText = section
@@ -163,8 +183,8 @@ export default function SakeABVclient(props){
                                             cursor:'pointer',
                                             background:'red',
                                             position:'absolute',
-                                            bottom:`${sake.abv*100}px`,
-                                            left:`${sake.price*2}px`,
+                                            bottom:`${sake.abv * yAxis}px`,
+                                            left:`${sake.price * xAxis}px`,
                                             borderRadius:'5px',
                                             overflow:'hidden',
                                             border:'1px solid black',

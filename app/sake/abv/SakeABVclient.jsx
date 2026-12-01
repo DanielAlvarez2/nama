@@ -21,9 +21,21 @@ export default function SakeABVclient(props){
             if (+sake.abv < minABV) minABV = +sake.abv
         }
     })
-    // alert('minABV: ' + minABV)
-    // alert('maxABV: ' + maxABV)
-    // alert('maxCost: ' + maxCost)
+
+    const leftABV = []
+    for (let i = minABV - 1; i <= Math.ceil(maxABV); i++){
+            leftABV.push(<div key={i} style={{color:'blue',position:'absolute',left:'15px',bottom:`calc(${i} * 100px)`}}>{i}%abv</div>)
+    }
+
+    const midABV = []
+    for (let i = minABV - 1; i <= Math.ceil(maxABV); i++){
+            midABV.push(<div key={i} style={{color:'blue',position:'absolute',left:'95vw',bottom:`calc(${i} * 100px)`}}>{i}%abv</div>)
+    }
+
+    const rightABV = []
+    for (let i = minABV - 1; i <= Math.ceil(maxABV); i++){
+            rightABV.push(<div key={i} style={{color:'blue',position:'absolute',left:'200vw',bottom:`calc(${i} * 100px)`}}>{i}%abv</div>)
+    }
 
     function openModal(section,producer,bin,size,price,description,image,staffInfo,abv){
         document.querySelector('#sake-modal').style.display = 'grid'
@@ -123,47 +135,11 @@ export default function SakeABVclient(props){
       <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'95vh',left:`calc(2 * 3000px)`}}>$3000</div>
 
 
-      <div style={{position:'absolute',left:'10px',bottom:`calc(7 * 100px)`}}>7%abv</div>
-      <div style={{position:'absolute',left:'10px',bottom:`calc(8 * 100px)`}}>8%abv</div>
-      <div style={{position:'absolute',left:'10px',bottom:`calc(9 * 100px)`}}>9%abv</div>
-      <div style={{position:'absolute',left:'10px',bottom:`calc(10 * 100px)`}}>10%abv</div>
-      <div style={{position:'absolute',left:'10px',bottom:`calc(11 * 100px)`}}>11%abv</div>
-      <div style={{position:'absolute',left:'10px',bottom:`calc(12 * 100px)`}}>12%abv</div>
-      <div style={{position:'absolute',left:'10px',bottom:`calc(13 * 100px)`}}>13%abv</div>
-      <div style={{position:'absolute',left:'10px',bottom:`calc(14 * 100px)`}}>14%abv</div>
-      <div style={{position:'absolute',left:'10px',bottom:`calc(15 * 100px)`}}>15%abv</div>
-      <div style={{position:'absolute',left:'10px',bottom:`calc(16 * 100px)`}}>16%abv</div>
-      <div style={{position:'absolute',left:'10px',bottom:`calc(17 * 100px)`}}>17%abv</div>
-      <div style={{position:'absolute',left:'10px',bottom:`calc(18 * 100px)`}}>18%abv</div>
-      <div style={{position:'absolute',left:'10px',bottom:`calc(19 * 100px)`}}>19%abv</div>
+{leftABV}
+{midABV}
+{rightABV}
 
-      <div style={{position:'absolute',left:'95vw',bottom:`calc(7 * 100px)`}}>7%abv</div>
-      <div style={{position:'absolute',left:'95vw',bottom:`calc(8 * 100px)`}}>8%abv</div>
-      <div style={{position:'absolute',left:'95vw',bottom:`calc(9 * 100px)`}}>9%abv</div>
-      <div style={{position:'absolute',left:'95vw',bottom:`calc(10 * 100px)`}}>10%abv</div>
-      <div style={{position:'absolute',left:'95vw',bottom:`calc(11 * 100px)`}}>11%abv</div>
-      <div style={{position:'absolute',left:'95vw',bottom:`calc(12 * 100px)`}}>12%abv</div>
-      <div style={{position:'absolute',left:'95vw',bottom:`calc(13 * 100px)`}}>13%abv</div>
-      <div style={{position:'absolute',left:'95vw',bottom:`calc(14 * 100px)`}}>14%abv</div>
-      <div style={{position:'absolute',left:'95vw',bottom:`calc(15 * 100px)`}}>15%abv</div>
-      <div style={{position:'absolute',left:'95vw',bottom:`calc(16 * 100px)`}}>16%abv</div>
-      <div style={{position:'absolute',left:'95vw',bottom:`calc(17 * 100px)`}}>17%abv</div>
-      <div style={{position:'absolute',left:'95vw',bottom:`calc(18 * 100px)`}}>18%abv</div>
-      <div style={{position:'absolute',left:'95vw',bottom:`calc(19 * 100px)`}}>19%abv</div>
 
-      <div style={{position:'absolute',left:'200vw',bottom:`calc(7 * 100px)`}}>7%abv</div>
-      <div style={{position:'absolute',left:'200vw',bottom:`calc(8 * 100px)`}}>8%abv</div>
-      <div style={{position:'absolute',left:'200vw',bottom:`calc(9 * 100px)`}}>9%abv</div>
-      <div style={{position:'absolute',left:'200vw',bottom:`calc(10 * 100px)`}}>10%abv</div>
-      <div style={{position:'absolute',left:'200vw',bottom:`calc(11 * 100px)`}}>11%abv</div>
-      <div style={{position:'absolute',left:'200vw',bottom:`calc(12 * 100px)`}}>12%abv</div>
-      <div style={{position:'absolute',left:'200vw',bottom:`calc(13 * 100px)`}}>13%abv</div>
-      <div style={{position:'absolute',left:'200vw',bottom:`calc(14 * 100px)`}}>14%abv</div>
-      <div style={{position:'absolute',left:'200vw',bottom:`calc(15 * 100px)`}}>15%abv</div>
-      <div style={{position:'absolute',left:'200vw',bottom:`calc(16 * 100px)`}}>16%abv</div>
-      <div style={{position:'absolute',left:'200vw',bottom:`calc(17 * 100px)`}}>17%abv</div>
-      <div style={{position:'absolute',left:'200vw',bottom:`calc(18 * 100px)`}}>18%abv</div>
-      <div style={{position:'absolute',left:'200vw',bottom:`calc(19 * 100px)`}}>19%abv</div>
 
       <div style={{height:'1px',background:'red',position:'absolute',bottom:'1550px',width:'6250px'}}></div>
 

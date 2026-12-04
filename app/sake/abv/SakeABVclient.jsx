@@ -6,7 +6,7 @@ import { AiTwotoneCloseCircle } from "react-icons/ai";
 export default function SakeABVclient(props){
 
     let xAxis = 2 // cost
-    let yAxis = 100 // abv
+    let yAxis = 175 // abv
 
     let minABV = 0
     let maxABV = 0
@@ -24,17 +24,17 @@ export default function SakeABVclient(props){
 
     const leftABV = []
     for (let i = minABV - 1; i <= Math.ceil(maxABV); i++){
-            leftABV.push(<div key={i} style={{color:'blue',position:'absolute',left:'15px',bottom:`calc(${i} * 100px)`}}>{i}%abv</div>)
+            leftABV.push(<div key={i} style={{color:'blue',position:'absolute',left:'15px',bottom:`calc(${i} * ${yAxis}px)`}}>{i}%abv</div>)
     }
 
     const midABV = []
     for (let i = minABV - 1; i <= Math.ceil(maxABV); i++){
-            midABV.push(<div key={i} style={{color:'blue',position:'absolute',left:'95vw',bottom:`calc(${i} * 100px)`}}>{i}%abv</div>)
+            midABV.push(<div key={i} style={{color:'blue',position:'absolute',left:'95vw',bottom:`calc(${i} * ${yAxis}px)`}}>{i}%abv</div>)
     }
 
     const rightABV = []
     for (let i = minABV - 1; i <= Math.ceil(maxABV); i++){
-            rightABV.push(<div key={i} style={{color:'blue',position:'absolute',left:'200vw',bottom:`calc(${i} * 100px)`}}>{i}%abv</div>)
+            rightABV.push(<div key={i} style={{color:'blue',position:'absolute',left:'200vw',bottom:`calc(${i} * ${yAxis}px)`}}>{i}%abv</div>)
     }
 
     function openModal(section,producer,bin,size,price,description,image,staffInfo,abv){
@@ -141,7 +141,7 @@ export default function SakeABVclient(props){
 
 
 
-      <div style={{height:'1px',background:'red',position:'absolute',bottom:'1550px',width:'6250px'}}></div>
+      <div style={{height:'1px',background:'red',position:'absolute',bottom:`calc(15.5 * ${yAxis}px)`,width:'6250px'}}></div>
 
       {props.allSakes.filter(sake=>sake.sequence && !sake.eightySix).map(sake=>
                               <div  key={sake._id}

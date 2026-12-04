@@ -115,7 +115,7 @@ export default function SakeABVclient(props){
 
     <div style={{ position:'relative',
                   minWidth:'100%',
-                  minHeight:'2000px',
+                  height:`calc(${maxABV + 1} * ${yAxis}px)`,
                   }}>
 
       <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'10px',left:`calc(2 * 250px)`}}>$250</div>

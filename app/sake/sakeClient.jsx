@@ -78,7 +78,7 @@ export default function SakeClient(props){
                                     </div>{/* .sake-flexbox-left */}
                                 </div>{/* .sake */}
                                 
-                                <div className='sake-modal-staff-info'></div>
+                                <div style={{marginTop:'10px'}} className='sake-modal-staff-info'></div>
                             </div>{/* .sake-producer */}
                     </div>{/* .sake-section */}
 

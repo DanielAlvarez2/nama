@@ -22,6 +22,21 @@ export default function SakeABVclient(props){
         }
     })
 
+    const pricesTop = []
+    for (let i=500;i<maxCost;i+=500){
+        pricesTop.push(<div key={`$${i}`} style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'10px',left:`${i * xAxis}px`}}>{`$${i}`}</div>)
+    }
+
+    const pricesBottom = []
+    for (let i=500;i<maxCost;i+=500){
+        pricesBottom.push(<div key={`$${i}`} style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'95vh',left:`${i * xAxis}px`}}>{`$${i}`}</div>)
+    }
+
+    const pricesLow = []
+    for (let i=500;i<maxCost;i+=500){
+        pricesLow.push(<div key={`$${i}`} style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'195vh',left:`${i * xAxis}px`}}>{`$${i}`}</div>)
+    }
+
     const leftABV = []
     for (let i = minABV - 1; i <= Math.ceil(maxABV); i++){
             leftABV.push(<div key={i} style={{color:'blue',position:'absolute',left:'15px',bottom:`calc(${i} * ${yAxis}px)`}}>{i}%abv</div>)
@@ -118,23 +133,15 @@ export default function SakeABVclient(props){
                   height:`calc(${maxABV + 1} * ${yAxis}px)`,
                   }}>
 
-      <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'10px',left:`calc(2 * 250px)`}}>$250</div>
-      <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'10px',left:`calc(2 * 500px)`}}>$500</div>
-      <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'10px',left:`calc(2 * 1000px)`}}>$1000</div>
-      <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'10px',left:`calc(2 * 1500px)`}}>$1500</div>
-      <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'10px',left:`calc(2 * 2000px)`}}>$2000</div>
-      <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'10px',left:`calc(2 * 2500px)`}}>$2500</div>
-      <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'10px',left:`calc(2 * 3000px)`}}>$3000</div>
+      <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'10px',left:`calc(${xAxis} * 250px)`}}>$250</div>
+      
+      <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'95vh',left:`calc(${xAxis} * 250px)`}}>$250</div>
+      
+      <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'195vh',left:`calc(${xAxis} * 250px)`}}>$250</div>
 
-      <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'95vh',left:`calc(2 * 250px)`}}>$250</div>
-      <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'95vh',left:`calc(2 * 500px)`}}>$500</div>
-      <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'95vh',left:`calc(2 * 1000px)`}}>$1000</div>
-      <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'95vh',left:`calc(2 * 1500px)`}}>$1500</div>
-      <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'95vh',left:`calc(2 * 2000px)`}}>$2000</div>
-      <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'95vh',left:`calc(2 * 2500px)`}}>$2500</div>
-      <div style={{background:'black',color:'white',padding:'5px',position:'absolute',top:'95vh',left:`calc(2 * 3000px)`}}>$3000</div>
-
-
+{pricesTop}
+{pricesBottom}
+{pricesLow}
 {leftABV}
 {midABV}
 {rightABV}

@@ -174,7 +174,7 @@ export default function SakeABVclient(props){
                                             translate: '0 50%',
                                         }}
                               >
-                                <img src={sake.cloudinary_secure_url} style={{width:'30px',display:'block',borderRadius:'0'}} />
+                                <img src={sake.cloudinary_secure_url} style={{maxHeight:`calc(0.2 * ${sake.size.slice(0,3)}px)`,display:'block',borderRadius:'0'}} />
                               </div>
                             )}
     </div>

@@ -8,6 +8,7 @@ import SoupForm from './SoupForm.jsx'
 import LunchForm from './LunchForm.jsx'
 import SmallPlatesForm from './SmallPlatesForm.jsx'
 import DinnerItem from './DinnerItem.jsx'
+import LunchItem from './LunchItem.jsx'
 import {useState} from 'react'
 
 export default function LunchClient(props){
@@ -77,7 +78,7 @@ export default function LunchClient(props){
                           {props.allItems.filter(item=>item.section == 'First Course').map(data=>{
                             return(
                               <div key={data._id}>
-                                <DinnerItem   
+                                <LunchItem   
                                               section={data.section}
                                               id={data._id}
                                               name1={data.name1} 
@@ -183,7 +184,7 @@ export default function LunchClient(props){
                           {props.allItems.filter(item=>item.section == 'Second Course').map(data=>{
                             return(
                               <div key={data._id}>
-                                <DinnerItem   
+                                <LunchItem   
                                               section={data.section}
                                               id={data._id}
                                               name1={data.name1} 
@@ -282,7 +283,7 @@ export default function LunchClient(props){
                           {props.allItems.filter(item=>item.section == 'Desserts').map(data=>{
                             return(
                               <div key={data._id}>
-                                <DinnerItem   
+                                <LunchItem   
                                               section={data.section}
                                               id={data._id}
                                               name1={data.name1} 
@@ -387,7 +388,7 @@ export default function LunchClient(props){
                           {props.allItems.filter(item=>item.section == 'Snacks').map(data=>{
                             return(
                               <div key={data._id}>
-                                <DinnerItem   
+                                <LunchItem   
                                               section={data.section}
                                               id={data._id}
                                               name1={data.name1} 
@@ -493,7 +494,7 @@ export default function LunchClient(props){
                           {props.allItems.filter(item=>item.section == 'Salad').map(data=>{
                             return(
                               <div key={data._id}>
-                                <DinnerItem   
+                                <LunchItem   
                                               section={data.section}
                                               id={data._id}
                                               name1={data.name1} 
@@ -570,7 +571,7 @@ export default function LunchClient(props){
                           {props.allItems.filter(item=>item.section == 'Mains').map(data=>{
                             return(
                               <div key={data._id}>
-                                <DinnerItem   
+                                <LunchItem   
                                               section={data.section}
                                               id={data._id}
                                               name1={data.name1} 
@@ -645,7 +646,7 @@ export default function LunchClient(props){
                           {props.allItems.filter(item=>item.section == 'Donburi').map(data=>{
                             return(
                               <div key={data._id}>
-                                <DinnerItem   
+                                <LunchItem   
                                               section={data.section}
                                               id={data._id}
                                               name1={data.name1} 
@@ -705,7 +706,7 @@ export default function LunchClient(props){
                           {props.allItems.filter(item=>item.section == 'Sashimi & Nigiri').map(data=>{
                             return(
                               <div key={data._id}>
-                                <DinnerItem   
+                                <LunchItem   
                                               section={data.section}
                                               id={data._id}
                                               name1={data.name1} 
@@ -771,7 +772,7 @@ export default function LunchClient(props){
                           {props.allItems.filter(item=>item.section == 'Maki').map(data=>{
                             return(
                               <div key={data._id}>
-                                <DinnerItem   
+                                <LunchItem   
                                               section={data.section}
                                               id={data._id}
                                               name1={data.name1} 
@@ -849,7 +850,7 @@ export default function LunchClient(props){
                           {props.allItems.filter(item=>item.section == 'Sushi Rolls').map(data=>{
                             return(
                               <div key={data._id}>
-                                <DinnerItem   
+                                <LunchItem   
                                               section={data.section}
                                               id={data._id}
                                               name1={data.name1} 

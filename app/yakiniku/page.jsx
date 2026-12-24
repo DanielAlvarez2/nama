@@ -22,6 +22,7 @@ export default function Yakiniku(){
       <div className="small-paper" style={{height:'auto',padding:'10px'}}>
         <br/>
         <h1>YAKINIKU</h1><br/>
+        <h2 style={{textAlign:'center'}}>$436/2ppl</h2> 
         <h2 style={{textAlign:'center'}}>yaki=grilled niku=meat</h2> 
         <h2 style={{textAlign:'center'}}>a.k.a. "Japanese BBQ"</h2>
         <h2 style={{textAlign:'center'}}>Every Sunday</h2>

@@ -41,7 +41,7 @@ export default function SakeClient(props){
     return(
     <div className="webpage sake-webpage">
 
-        <div id='sake-modal' className='no-print' style={{width:'100vw'}}>
+        <div id='sake-modal' className='no-print' style={{width:'100vw !important'}}>
             <div id='sake-modal-content' style={{width:'6in'}}>
                 <AiTwotoneCloseCircle   
                                         className='close-button'

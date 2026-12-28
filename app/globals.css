@@ -490,7 +490,7 @@ h1{
   width:100vw !important;
   height:100vh;
   background:#f3eee7;
-  background:pink;
+  /* background:pink; */
   z-index: 100;
   display: none;
   place-content: center;

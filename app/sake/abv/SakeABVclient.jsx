@@ -83,10 +83,11 @@ export default function SakeABVclient(props){
     <>
     {/* <h1>Sake ABV</h1> */}
               <div id='sake-modal' className='no-print'>
-                  <div id='sake-modal-content' style={{width:'6in'}}>
                       <AiTwotoneCloseCircle   
                                               className='close-button'
                                               onClick={closeModal} />
+                  <div id='sake-modal-content' 
+                  style={{maxWidth:'6in'}}>
                       <div style={{width:'100%',textAlign:'center'}}>
                           <img id='sake-modal-image' />
                       </div>

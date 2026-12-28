@@ -46,7 +46,7 @@ export default function SakeClient(props){
                                         className='close-button'
                                         onClick={closeModal} />
             <div id='sake-modal-content' 
-            // style={{width:'6in'}}
+            style={{width:'6in'}}
             >
                 
                 <div style={{width:'100%',textAlign:'center'}}>
